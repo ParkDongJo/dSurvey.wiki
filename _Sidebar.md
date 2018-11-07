@@ -2,4 +2,4 @@
 - [Home](https://github.com/ParkDongJo/dSurvey/wiki)
 
 **Dapp**
-- [환경설정](https://github.com/cchaining/gochain/wiki/Go_%ED%8C%A8%ED%82%A4%EC%A7%80)
+- [개발 환경 설정](https://github.com/ParkDongJo/dSurvey/wiki/%EA%B0%9C%EB%B0%9C-%ED%99%98%EA%B2%BD-%EC%84%A4%EC%A0%95)
